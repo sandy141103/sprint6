@@ -1,0 +1,3 @@
+-Les controllers doivent etre dans le package controller
+-Les controllers doivent etre annnoté par mg.itu16.annotation.Controller
+-fonctionnement: on cherche les controller dans WEB-INF.classes.controller
